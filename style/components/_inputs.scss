@@ -1,0 +1,39 @@
+@use "../variables/colors";
+
+@use "../mixins/border";
+
+input[type="text"],
+input[type="date"],
+input[type="time"] {
+  font-size: 1.2rem;
+
+  padding: 1rem 3.6rem 1rem 1rem;
+
+  @include border.border(1px, solid, colors.$light-gray);
+
+  border-radius: 0.8rem;
+
+  width: 100%;
+
+  height: 4rem;
+
+  box-sizing: border-box;
+}
+
+#datetimeDisplay {
+  padding: 1rem 4rem 1rem 1.2rem;
+
+  font-size: 1.2rem;
+
+  @include border.border(1px, solid, colors.$light-gray);
+
+  border-radius: 0.8rem;
+
+  width: 100%;
+
+  height: 4rem;
+
+  cursor: pointer;
+
+  margin-bottom: 1.6rem;
+}

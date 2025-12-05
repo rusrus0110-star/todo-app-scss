@@ -1,0 +1,28 @@
+@use "../mixins/common";
+@use "../mixins/shadow";
+
+.todo-list {
+  list-style: none;
+  margin-bottom: 8rem;
+  max-height: 65vh;
+  overflow-y: auto;
+  padding-right: 0.25rem;
+  @include common.scroll;
+
+  li {
+    background: whitesmoke;
+    padding: 1.2rem;
+    border-radius: 1rem;
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+    @include shadow.shadow(0 2px 6px rgba(0, 0, 0, 0.05));
+    display: flex;
+    align-items: center;
+  }
+  .task-checkbox {
+    margin-right: 1rem;
+    width: 1.2rem;
+    height: 1.2rem;
+    accent-color: #0f105c;
+  }
+}

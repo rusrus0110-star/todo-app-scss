@@ -1,0 +1,14 @@
+@use "../variables/colors" as colors;
+@use "../mixins/border";
+
+.container {
+  width: 98%;
+  max-width: 28rem;
+  height: 100dvh;
+  margin-top: 0.3rem;
+  background-color: colors.$white;
+  gap: 0.5rem;
+  position: relative;
+  padding: 0.5rem;
+  @include border.radius(0.5rem);
+}

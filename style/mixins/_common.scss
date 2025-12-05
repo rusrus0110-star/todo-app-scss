@@ -1,0 +1,9 @@
+@mixin scroll {
+  &::-webkit-scrollbar {
+    width: 0.6rem;
+  }
+  &::-webkit-scrollbar-thumb {
+    background-color: #ccc;
+    border-radius: 0.25rem;
+  }
+}

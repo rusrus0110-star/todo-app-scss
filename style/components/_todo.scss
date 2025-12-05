@@ -1,0 +1,18 @@
+@use "../variables/colors";
+
+.todo-app {
+  background: colors.$white;
+  border-radius: 5rem;
+  padding: 0.75rem;
+
+  h2 {
+    font-size: 1.6rem;
+    margin-bottom: 0.25rem;
+  }
+
+  p {
+    color: colors.$text-gray;
+    margin-bottom: 1.2rem;
+    font-size: 1.2rem;
+  }
+}

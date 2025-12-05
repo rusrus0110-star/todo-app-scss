@@ -1,0 +1,25 @@
+@use "../variables/colors";
+@use "../mixins/border";
+
+.search-wrapper {
+  position: relative;
+  width: 100%;
+
+  input[type="text"] {
+    width: 100%;
+    padding: 1.2rem;
+    @include border.border(1px, solid, colors.$light-gray);
+    border-radius: 10rem;
+    background-color: whitesmoke;
+  }
+
+  i.material-symbols-rounded {
+    position: absolute;
+    right: 1.2rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #aaa;
+    font-size: 1.8rem;
+    pointer-events: none;
+  }
+}

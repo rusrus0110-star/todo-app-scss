@@ -1,0 +1,22 @@
+@use "../variables/colors";
+
+@use "../mixins/shadow";
+
+@use "../mixins/border";
+
+.floating-btn {
+  position: absolute;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  background-color: #e8def8;
+  color: #0f105c;
+  width: 3.5rem;
+  height: 3.5rem;
+  font-size: 1.6rem;
+
+  border: none;
+
+  @include border.radius(0.8rem);
+
+  @include shadow.shadow(0 0.25rem 1.2rem rgba(0, 0, 0, 0.2));
+}

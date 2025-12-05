@@ -1,0 +1,73 @@
+@use "../variables/colors";
+
+@use "../mixins/border";
+
+@use "../mixins/shadow";
+
+.bottom-sheet {
+  display: none;
+
+  position: absolute;
+
+  bottom: 0;
+
+  left: 0;
+
+  right: 0;
+
+  width: 98%;
+
+  margin: 0 auto;
+
+  background: colors.$white;
+
+  @include border.radius(2rem);
+
+  padding: 20px;
+
+  @include shadow.shadow(0 -2px 12px rgba(0, 0, 0, 0.2));
+
+  transform: translateY(100%);
+
+  transition: transform 0.3s ease-in-out;
+
+  &.active {
+    display: block;
+
+    transform: translateY(0);
+  }
+
+  label {
+    font-size: 1.2rem;
+  }
+}
+
+.actions {
+  display: flex;
+
+  justify-content: flex-end;
+
+  gap: 0.8rem;
+
+  button {
+    padding: 0.5rem 1.2rem;
+
+    border-radius: 2rem;
+
+    font-size: 1.2rem;
+
+    border: none;
+
+    &[type="submit"] {
+      background: #0f105c;
+
+      color: colors.$white;
+    }
+
+    &[type="reset"] {
+      background: #ddd;
+
+      color: #333;
+    }
+  }
+}

@@ -1,0 +1,7 @@
+@mixin border($size: 1px, $type: solid, $color: #ccc) {
+  border: $size $type $color;
+}
+
+@mixin radius($value: 0.8rem) {
+  border-radius: $value;
+}
